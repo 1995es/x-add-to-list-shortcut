@@ -1,0 +1,11 @@
+{
+  "name": "x-add-to-list-shortcut",
+  "version": "2.1.0",
+  "description": "Keep your X lists up to date without the friction: follow someone, and X's list dialog opens right away.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "package": "mkdir -p dist && rm -f dist/x-add-to-list-shortcut.zip && zip -r dist/x-add-to-list-shortcut.zip manifest.json src _locales LICENSE"
+  }
+}

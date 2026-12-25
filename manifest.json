@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "version": "2.1.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["src/page.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["src/labels.js", "src/notice.js", "src/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
