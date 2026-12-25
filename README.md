@@ -1,5 +1,9 @@
 # Add to List Shortcut for X
 
+[![Compatible with Google Chrome 111 or later](https://img.shields.io/badge/Google_Chrome-111+-4285F4?logo=googlechrome&logoColor=white)](#how-to-use-it)
+
+<img src="docs/demo.gif" width="420" alt="Demo: after a click on Follow, the X list dialog opens and the person is added to the Tech list.">
+
 ## What it is
 
 **Follow a person. Pick a list. Done.**
